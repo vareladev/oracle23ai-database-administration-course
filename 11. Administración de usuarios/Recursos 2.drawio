@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36" version="24.7.13">
+  <diagram name="Page-1" id="-hX1dJadRL1kamhKN3YP">
+    <mxGraphModel dx="1035" dy="501" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EziEt06DkDWPzILaRM-B-18" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;arrowWidth=0.48039215686274966;arrowSize=0.48529411764705943;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="250" y="100" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-2" value="" style="sketch=0;outlineConnect=0;fillColor=#f9f7ed;strokeColor=#36393d;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.authenticated_user;" vertex="1" parent="1">
+          <mxGeometry x="241" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-3" value="Privilegio común.&lt;div style=&quot;font-size: 15px;&quot;&gt;Ejemplo:&lt;span style=&quot;font-weight: normal;&quot;&gt; crear conexiones a la base de datos&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry y="160" width="540" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-6" value="Esquema&lt;br&gt;SYS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-7" value="Esquema 1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="140" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-8" value="Esquema 2" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="280" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-9" value="Esquema 3" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="420" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-11" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;arrowWidth=0.4;arrowSize=0.31;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="30" y="220" width="60" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-12" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;arrowWidth=0.4;arrowSize=0.31;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="170" y="220" width="60" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-13" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;arrowWidth=0.4;arrowSize=0.31;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="314" y="220" width="60" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-14" value="" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;arrowWidth=0.4;arrowSize=0.31;fillColor=#f9f7ed;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="454" y="220" width="60" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-10" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.no_symbol;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" vertex="1" parent="1">
+          <mxGeometry x="35" y="260" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-15" value="Conjunto de privilegios 1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="150" y="250" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-16" value="Conjunto de privilegios 2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="294" y="250" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EziEt06DkDWPzILaRM-B-17" value="Conjunto de privilegios 3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="434" y="250" width="100" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

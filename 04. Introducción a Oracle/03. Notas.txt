@@ -1,0 +1,37 @@
+
+
+Memoria
+Shared pool: instrucciones SQL y componentes de los diccionarios de datoss
+Buffer Cache: Zona más grande de la SGA, destinada a guardar datos recuperados desde disco
+Large Pool:
+Java Pool: Dependencias necesarias para componentes que dependen de Java, es opcional
+Streams Pool: Oracle Streams permite la replicación de objetos y datos dentro de la misma base de datos o a otra base de datos.
+Fixed Pool: metadatos de la SGA
+Redo log buffer: se almacenan las transacciones que se hacen en la base de datos
+
+Proceso
+DBW: se encarga de escribir de la memoria a los archivos
+LGWR: se encarga de escribir el contenido del buffer redo log a los archivos redo log online
+CKPT: gestiona la información de los checkpoint realizados por la base de datos
+SMON: se encarga de recuperar *automáticamente* la instancia cuando sucede algo inesperado por ejemplo un corte eléctrico
+PMON: Monitoriza los procesos que se conectan a la base de datos (PGA) realiza un proceso de limpieza si un proceso falla
+
+Archivos
+archivos de datos, contienen los datos 
+Archivos Redo log: Permiten recuperar la base de datos en caso de un problema
+archivos de control: Información sobre la base de datos y su estructura
+Históricos redo log
+Archivos de back up
+Archivos de contraseñas
+Archivos de trazas y alertas
+Archivos de parámetros
+
+
+
+
+
+
+https://oracle-patches.com/en/databases/oracle/oracle-database-and-instance
+http://deckerix.com/blog/arquitectura-de-procesos-de-una-base-de-datos-oracle/
+https://jorgesanchez.net/manuales/abd/arquitectura-oracle.html#
+

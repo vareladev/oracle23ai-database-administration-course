@@ -1,0 +1,19 @@
+Notas
+
+- Redo log archivo que contiene las ultimas transacciones
+- En este momento si alguien quiere consultar el dato, obtendrá el 4 porque ya esta validado en memoria y en el redo log
+- Si algo falla en este momento, Oracle verifica si existen modificaciones de datos en el redo log que no concuerdan con los data file
+- Este mecanismo permite optimizar el rendimiento, primero, porque escribir en disco es un proceso mucho más tardado que leer. Segundo, porque el algoritmo de escritura de un datafile es mucho mas complejo que el de un redo log, en el redo log se busca la escritura secuencial
+- Bajo ciertas circunstancias, por ejemplo que se llene el redolog, se produce un CHECKPOINT proceso en el que todo el buffer cache modificado se baja a disco, el costo computacional de este mecanismo es menor que el de ir registro por registro 
+- Al ejecutarse el CHECKPOINT, se registra en los archivos de control que se producido un CHECKPOINT y el redo log se elimina (aunque aclararemos esto más adelante)
+
+
+=========================================================================================
+REDOLOG FILES
+- Consta de dos o más archivos que almacenan todos los cambios realizados en la base de datos 
+- Los Redo log trabajan con registros Redo (Redo entry), que son una descripción de un cambio realizado en  la base de datos.
+- Inicialmente, los redo log entry se almacenan en el redo log buffer (memoria), 
+- El proceso Log Writter se encarga de escribir el contenido del redo log buffer en los redo log files
+- Cuando un registros Redo se escribe en el redo log file se le asigna un SCN (system change number) 
+- Solo cuando todos los registros Redo relacionados a una transacción se han escrito en el redo log file se notifica la confirmación del commit
+

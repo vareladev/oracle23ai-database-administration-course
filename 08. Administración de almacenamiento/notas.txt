@@ -1,0 +1,37 @@
+SELECT * FROM DBA_TABLESPACES;
+- SYSTEM: guarda las tablas de la base de datos, no se debería manipular
+- SYSAUX: auxliliar de SYSTEM, al igual que SYSTEM, no se debería manipular
+- UNDOTBS1: 
+- TEMP: se guardan las consultas realizadas a la base de datos
+- USERS: tablespace destinado a los usuarios, aunque en la práctica, se recomienda crear tablespaces a los usuarios.
+
+
+SELECT * FROM DBA_DATA_FILES;
+Muestra el sitio donde se guarda el DATA FILE relacionado a cada TABLESPACE. Cada TABLESPACE puede tener de 1 a N DATAFILES relacionados
+
+SELECT * FROM DBA_TEMP_FILES;
+Muestra los archivos relacionados al TABLESPACE TEMP
+
+Creando tablespaces
+- No existe una restricción sobre donde crear los tablespaces
+- Por defecto se crean con 10 Bytes
+- Los tablespace normales son tipo permanentes, existen los tablespace UNDO y los tablespace temporales
+
+-- 6. Modificando el estado de un tablespace
+por defecto: READ WRITE
+Opcionales:
+READ ONLY
+OFFLINE
+	NORMAL, TEMPORARY, IMMEDIATE
+	
+Ventajas de un tablespace READ ONLY
+- Mejora el rendimiento
+- Util para datos que ya no debería poder modificarse
+Ventajas de un tablspace OFFLINE
+- Permite realizar mantenimientos cuando mientras los datos no se estan modificando
+- Por lo tanto cada bloque lógico de un programa debería poder separarse en diversos tablespaces para evitar que toda la aplicacion quede inhabilitada
+
+
+
+
+
